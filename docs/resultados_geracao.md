@@ -5,7 +5,7 @@ Resultado da execução do notebook `04_geracao`: o RAG completo (busca + respos
 | Item | Valor |
 |---|---|
 | Data | 13/12/2026 |
-| Base de conhecimento | 101 chunks de até 800 caracteres, com sobreposição de 100 |
+| Base de conhecimento | 101 chunks de até 800 caracteres, com sobreposição de até 100 (só linhas inteiras; 43 dos 100 pares vizinhos não têm sobreposição) |
 | Trechos por pergunta | 5 (os mais parecidos com a pergunta) |
 | Modelo de embedding | `intfloat/multilingual-e5-small` |
 | Modelo de geração | `claude-haiku-5-5` (`max_tokens` = 4.096) |
