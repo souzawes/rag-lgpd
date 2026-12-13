@@ -1,0 +1,14 @@
+# segredos
+.env
+
+# gerados pelos notebooks (podem ser recriados rodando 01 a 03)
+data/interim/
+data/processed/
+chroma_db/
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# post site pessoal
+article_post.md

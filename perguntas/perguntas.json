@@ -1,0 +1,86 @@
+[
+  {
+    "id": "q01",
+    "pergunta": "Em quais situações uma empresa pode usar meus dados pessoais?"
+  },
+  {
+    "id": "q02",
+    "pergunta": "O que a lei considera dado pessoal sensível?"
+  },
+  {
+    "id": "q03",
+    "pergunta": "Quando é permitido tratar dados de saúde sem o consentimento do titular?"
+  },
+  {
+    "id": "q04",
+    "pergunta": "Dados anonimizados continuam protegidos pela LGPD?"
+  },
+  {
+    "id": "q05",
+    "pergunta": "Quais cuidados são exigidos ao tratar dados de crianças?"
+  },
+  {
+    "id": "q06",
+    "pergunta": "Que direitos eu tenho sobre os meus dados que uma empresa guarda?"
+  },
+  {
+    "id": "q07",
+    "pergunta": "Posso enviar dados pessoais de clientes para um servidor em outro país?"
+  },
+  {
+    "id": "q08",
+    "pergunta": "Toda empresa precisa ter um encarregado de dados (DPO)? O que ele faz?"
+  },
+  {
+    "id": "q09",
+    "pergunta": "Qual o prazo para comunicar um vazamento de dados à ANPD?"
+  },
+  {
+    "id": "q10",
+    "pergunta": "Qual o valor máximo da multa por descumprir a LGPD?"
+  },
+  {
+    "id": "q11",
+    "pergunta": "A ANPD é uma Autoridade ou uma Agência? Qual a natureza jurídica dela?"
+  },
+  {
+    "id": "q12",
+    "pergunta": "A ANPD pode editar normas e fiscalizar empresas?"
+  },
+  {
+    "id": "q13",
+    "pergunta": "A LGPD se aplica a dados usados em reportagens jornalísticas? Esse artigo foi alterado por alguma lei?"
+  },
+  {
+    "id": "q14",
+    "pergunta": "O que a LGPD mudou no Marco Civil da Internet?"
+  },
+  {
+    "id": "q15",
+    "pergunta": "Quando a LGPD entrou em vigor?"
+  },
+  {
+    "id": "q16",
+    "pergunta": "Quem sancionou a LGPD e em que data?"
+  },
+  {
+    "id": "q17",
+    "pergunta": "Qual a pena de prisão para quem vaza dados pessoais?"
+  },
+  {
+    "id": "q18",
+    "pergunta": "Qual o prazo para devolver um produto comprado pela internet?"
+  },
+  {
+    "id": "q19",
+    "pergunta": "O Art. 56 da LGPD está em vigor?"
+  },
+  {
+    "id": "q20",
+    "pergunta": "O que diz o Art. 55-B?"
+  },
+  {
+    "id": "q21",
+    "pergunta": "A LGPD prevê a suspensão do banco de dados como sanção?"
+  }
+]

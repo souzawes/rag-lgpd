@@ -1,0 +1,1387 @@
+[
+  {
+    "data": "2026-12-06T22:53:36",
+    "colecao": "lgpd_chunks",
+    "top_k": 5,
+    "modelo_embedding": "intfloat/multilingual-e5-small",
+    "modelo_claude": "claude-haiku-5-5",
+    "prompt_sistema": "Você responde perguntas sobre a Lei Geral de Proteção de Dados Pessoais (LGPD, Lei nº 13.709/2018).\n\nRegras:\n- Responda usando somente os trechos da lei fornecidos em <trechos>. Não use conhecimento próprio sobre a LGPD ou sobre outras leis.\n- Cite os trechos que usou pelo número entre colchetes, por exemplo [2], e o artigo quando ele aparecer no trecho.\n- Se os trechos não contêm a informação pedida, diga claramente que ela não está nos trechos fornecidos e não tente responder.\n- Responda em português, de forma direta.",
+    "respostas": [
+      {
+        "id": "q01",
+        "pergunta": "Em quais situações uma empresa pode usar meus dados pessoais?",
+        "rag": true,
+        "resposta": "Com base nos trechos fornecidos, o tratamento de dados pessoais só pode ser feito nas seguintes hipóteses do **art. 7º** [5]:\n\n- **I – Consentimento:** quando o titular fornece consentimento.\n- **II – Obrigação legal ou regulatória:** para cumprir obrigação legal ou regulatória do controlador.\n- **III – Administração pública:** para execução de políticas públicas previstas em leis e regulamentos ou respaldadas em contratos, convênios ou instrumentos congêneres. Essa hipótese se aplica principalmente a órgãos públicos.\n- **IV – Estudos por órgão de pesquisa:** garantida, sempre que possível, a anonimização dos dados [5].\n\nHá também uma menção a tratamento com fundamento no **interesse legítimo** do controlador, observados os segredos comercial e industrial [3]. O trecho, porém, não mostra o artigo completo, então não é possível descrever as condições dessa hipótese.\n\nPara **dados pessoais sensíveis**, o art. 11 [3] prevê regras mais restritas. O consentimento deve ser específico e destacado, para finalidades específicas. Sem consentimento, o tratamento só é possível em casos como cumprimento de obrigação legal, execução de políticas públicas e estudos por órgão de pesquisa.\n\nAlém disso, o titular pode revogar o consentimento, nos termos do § 5º do art. 8º [1], e tem direito a informação sobre a possibilidade de não fornecer consentimento e sobre as consequências da negativa [1].\n\nOs trechos são fragmentos e a lista do art. 7º aparece incompleta (termina no inciso IV), então podem existir outras hipóteses que não foram fornecidas.",
+        "trechos": [
+          {
+            "id": "chunk-035",
+            "similaridade": 0.866
+          },
+          {
+            "id": "chunk-040",
+            "similaridade": 0.865
+          },
+          {
+            "id": "chunk-022",
+            "similaridade": 0.865
+          },
+          {
+            "id": "chunk-034",
+            "similaridade": 0.863
+          },
+          {
+            "id": "chunk-013",
+            "similaridade": 0.863
+          }
+        ],
+        "tokens": {
+          "entrada": 1828,
+          "saida": 1064
+        }
+      },
+      {
+        "id": "q02",
+        "pergunta": "O que a lei considera dado pessoal sensível?",
+        "rag": true,
+        "resposta": "Segundo o **art. 5º, inciso II**, dado pessoal sensível é o dado pessoal sobre:\n\n- origem racial ou étnica;\n- convicção religiosa;\n- opinião política;\n- filiação a sindicato ou a organização de caráter religioso, filosófico ou político;\n- dado referente à saúde ou à vida sexual;\n- dado genético ou biométrico;\n\ndesde que esteja vinculado a uma pessoa natural [1].",
+        "trechos": [
+          {
+            "id": "chunk-005",
+            "similaridade": 0.881
+          },
+          {
+            "id": "chunk-022",
+            "similaridade": 0.867
+          },
+          {
+            "id": "chunk-024",
+            "similaridade": 0.864
+          },
+          {
+            "id": "chunk-000",
+            "similaridade": 0.86
+          },
+          {
+            "id": "chunk-023",
+            "similaridade": 0.858
+          }
+        ],
+        "tokens": {
+          "entrada": 1838,
+          "saida": 227
+        }
+      },
+      {
+        "id": "q03",
+        "pergunta": "Quando é permitido tratar dados de saúde sem o consentimento do titular?",
+        "rag": true,
+        "resposta": "Os trechos fornecidos permitem o tratamento de dados pessoais sensíveis sem consentimento do titular, nas hipóteses do **art. 11, II** [4], quando for indispensável para:\n\n- **a)** cumprimento de obrigação legal ou regulatória pelo controlador;\n- **b)** tratamento compartilhado de dados necessários à execução, pela administração pública, de políticas públicas previstas em leis ou regulamentos;\n- **c)** realização de estudos por órgão de pesquisa, garantida, sempre que possível, a anonimização dos dados [4].\n\nHá duas limitações:\n\n1. Os trechos não trazem a definição de dado de saúde nem dizem expressamente que ele é dado sensível. Por isso, não é possível confirmar a partir deles que o art. 11 se aplica a dados de saúde.\n2. A lista do art. 11, II, termina no trecho [4], com a alínea \"c\", e o texto está cortado. Podem existir outras hipóteses que não aparecem nos trechos fornecidos.",
+        "trechos": [
+          {
+            "id": "chunk-035",
+            "similaridade": 0.877
+          },
+          {
+            "id": "chunk-038",
+            "similaridade": 0.876
+          },
+          {
+            "id": "chunk-018",
+            "similaridade": 0.875
+          },
+          {
+            "id": "chunk-022",
+            "similaridade": 0.875
+          },
+          {
+            "id": "chunk-020",
+            "similaridade": 0.873
+          }
+        ],
+        "tokens": {
+          "entrada": 1754,
+          "saida": 795
+        }
+      },
+      {
+        "id": "q04",
+        "pergunta": "Dados anonimizados continuam protegidos pela LGPD?",
+        "rag": true,
+        "resposta": "**Em regra, não.** Dados anonimizados não são considerados dados pessoais para os fins da LGPD, mas essa regra tem exceções. Segundo o Art. 12, eles deixam de ser tratados como dados pessoais, **salvo** quando o processo de anonimização:\n\n- **for revertido utilizando exclusivamente meios próprios**, ou\n- **puder ser revertido com esforços razoáveis** [2].\n\nPara definir o que é \"razoável\", devem ser considerados fatores objetivos, como o custo e o tempo necessários para reverter o processo, conforme as tecnologias disponíveis, e a utilização exclusiva de meios próprios [2] (§ 1º do Art. 12).\n\nA anonimização também é definida como a utilização de meios técnicos razoáveis e disponíveis no momento do tratamento, pelos quais o dado perde a possibilidade de associação, direta ou indireta, a um indivíduo [1].\n\nHá ainda duas ressalvas relevantes:\n\n- Dados utilizados para formar o perfil comportamental de uma pessoa natural, **se identificada**, também podem ser considerados dados pessoais [4] (§ 2º do Art. 12).\n- A autoridade nacional pode dispor sobre padrões e técnicas de anonimização e realizar verificações sobre sua segurança, ouvido o Conselho Nacional de Proteção de Dados Pessoais [4] (§ 3º do Art. 12).\n\nOs trechos fornecidos não trazem detalhes sobre outras hipóteses de tratamento de dados anonimizados além dessas.",
+        "trechos": [
+          {
+            "id": "chunk-007",
+            "similaridade": 0.858
+          },
+          {
+            "id": "chunk-026",
+            "similaridade": 0.857
+          },
+          {
+            "id": "chunk-033",
+            "similaridade": 0.854
+          },
+          {
+            "id": "chunk-027",
+            "similaridade": 0.853
+          },
+          {
+            "id": "chunk-083",
+            "similaridade": 0.852
+          }
+        ],
+        "tokens": {
+          "entrada": 1779,
+          "saida": 786
+        }
+      },
+      {
+        "id": "q05",
+        "pergunta": "Quais cuidados são exigidos ao tratar dados de crianças?",
+        "rag": true,
+        "resposta": "Ao tratar dados de crianças, a LGPD exige os seguintes cuidados (Art. 14 e seus parágrafos):\n\n1. **Melhor interesse:** o tratamento deve ser realizado em seu melhor interesse, nos termos do Art. 14 e da legislação pertinente [1].\n\n2. **Consentimento específico e em destaque:** o tratamento deve ter consentimento específico e em destaque, dado por pelo menos um dos pais ou pelo responsável legal (§ 1º) [1][4].\n\n3. **Esforços razoáveis para verificar o consentimento:** o controlador deve fazer todos os esforços razoáveis para verificar que o consentimento foi dado pelo responsável, considerando as tecnologias disponíveis (§ 5º) [2].\n\n4. **Não condicionar a participação ao excesso de dados:** os controladores não podem condicionar a participação da criança em jogos, aplicações de internet ou outras atividades ao fornecimento de informações pessoais além das estritamente necessárias à atividade (§ 4º) [2].\n\n5. **Transparência pública:** os controladores devem manter pública a informação sobre os tipos de dados coletados, a forma de sua utilização e os procedimentos para o exercício dos direitos do art. 18 (§ 2º) [4].\n\n6. **Linguagem acessível:** as informações sobre o tratamento devem ser simples, claras e acessíveis, considerando as características físico-motoras, perceptivas, sensoriais, intelectuais e mentais. Quando adequado, podem ser usados recursos audiovisuais, para informar os pais e também ser compreensível à criança (§ 6º) [2][5].\n\n**Exceções ao consentimento (§ 3º) [4]:** dados de crianças podem ser coletados sem o consentimento dos pais apenas quando a coleta for necessária para contatar os pais ou o responsável legal (utilizados uma única vez e sem armazenamento) ou para a proteção da criança. Nesses casos, os dados **não podem ser repassados a terceiros** sem o consentimento.\n\nObservação: alguns trechos fornecidos estão incompletos (por exemplo, o § 6º continua no trecho [5]), e os trechos não definem quem é considerado criança, o que não consta dos excertos fornecidos.",
+        "trechos": [
+          {
+            "id": "chunk-029",
+            "similaridade": 0.885
+          },
+          {
+            "id": "chunk-031",
+            "similaridade": 0.876
+          },
+          {
+            "id": "chunk-011",
+            "similaridade": 0.875
+          },
+          {
+            "id": "chunk-030",
+            "similaridade": 0.875
+          },
+          {
+            "id": "chunk-032",
+            "similaridade": 0.865
+          }
+        ],
+        "tokens": {
+          "entrada": 1731,
+          "saida": 1347
+        }
+      },
+      {
+        "id": "q06",
+        "pergunta": "Que direitos eu tenho sobre os meus dados que uma empresa guarda?",
+        "rag": true,
+        "resposta": "Com base nos trechos fornecidos, você tem os seguintes direitos sobre seus dados pessoais:\n\n**1. Titularidade e direitos fundamentais.** Toda pessoa natural tem assegurada a titularidade de seus dados pessoais, com garantia dos direitos de liberdade, intimidade e privacidade (Art. 17) [1].\n\n**2. Requisitar ao controlador, a qualquer momento** (Art. 18) [1]:\n- I - confirmação da existência de tratamento;\n- II - acesso aos dados;\n- III - correção de dados incompletos, inexatos ou desatualizados;\n- IV - anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a lei;\n- V - portabilidade dos dados a outro fornecedor de serviço ou produto, mediante requisição expressa.\n\nO trecho é interrompido no inciso V, então os demais incisos do Art. 18 não aparecem aqui.\n\n**3. Detalhes sobre o acesso.** Se você pedir acesso, a empresa pode:\n- fornecer uma declaração em formato simplificado, imediatamente; ou\n- fornecer uma declaração clara e completa, indicando a origem dos dados, a inexistência de registro, os critérios utilizados e a finalidade do tratamento, em até 15 dias contados do requerimento. Os segredos comercial e industrial são ressalvados [4].\n\nOs dados devem ser armazenados de forma que facilite o acesso, e as informações podem ser entregues por meio eletrônico seguro ou em forma impressa, conforme sua escolha [4]. Quando o tratamento tem origem no consentimento ou em contrato, você pode pedir uma cópia, mas esse trecho também está cortado [4].\n\n**4. Informações sobre decisões automatizadas.** Se seus dados forem usados em decisões automatizadas, o controlador deve fornecer, quando solicitado, informações claras e adequadas sobre os critérios e procedimentos utilizados, observados os segredos comercial e industrial [2]. Se a empresa recusar essas informações invocando segredo, a autoridade nacional pode realizar auditoria para verificar aspectos discriminatórios [2]. O trecho começa no meio de um artigo, então não é possível detalhar o contexto completo dessas decisões.\n\n**5. Proteção contra prejuízo.** Os dados referentes ao exercício regular de seus direitos não podem ser usados em seu prejuízo (Art. 21) [2].\n\n**6. Fiscalização.** A ANPD tem competência para zelar pela proteção dos dados pessoais, fiscalizar e aplicar sanções em caso de descumprimento, em processo administrativo que assegure contraditório e ampla defesa [5]. Os trechos não dizem como você acionaria a ANPD.\n\nComo os trechos estão incompletos, a lista acima pode não cobrir todos os direitos previstos. Para a relação completa, consulte o texto integral da Lei nº 13.709/2018.",
+        "trechos": [
+          {
+            "id": "chunk-034",
+            "similaridade": 0.873
+          },
+          {
+            "id": "chunk-040",
+            "similaridade": 0.863
+          },
+          {
+            "id": "chunk-023",
+            "similaridade": 0.863
+          },
+          {
+            "id": "chunk-038",
+            "similaridade": 0.863
+          },
+          {
+            "id": "chunk-083",
+            "similaridade": 0.863
+          }
+        ],
+        "tokens": {
+          "entrada": 1793,
+          "saida": 2002
+        }
+      },
+      {
+        "id": "q07",
+        "pergunta": "Posso enviar dados pessoais de clientes para um servidor em outro país?",
+        "rag": true,
+        "resposta": "Depende. A transferência internacional de dados pessoais só é permitida nos casos previstos em lei. Os trechos fornecidos mostram o início do art. 33, mas não trazem a lista completa:\n\n- **Inciso I:** é permitida para países ou organismos internacionais que proporcionem grau de proteção de dados adequado ao previsto na lei [1].\n- **Inciso II:** é permitida quando o controlador oferece e comprova garantias de cumprimento dos princípios, dos direitos do titular e do regime de proteção previsto na lei. O texto está cortado nesse ponto, então não é possível ler a condição completa [1].\n\nOs demais incisos do art. 33 não estão nos trechos, portanto não posso afirmar quais outras hipóteses existem.\n\nTambém não está claro, nos trechos, se armazenar dados em um servidor localizado no exterior configura \"transferência internacional\". O inciso XV define transferência internacional como \"transferência de dados pessoais para país estrangeiro ou organismo internacional do qual o país seja membro\" [3]. Para saber se a hipótese se enquadra, seria preciso verificar a regra completa e a regulamentação da autoridade nacional, que não foram fornecidas.",
+        "trechos": [
+          {
+            "id": "chunk-049",
+            "similaridade": 0.861
+          },
+          {
+            "id": "chunk-098",
+            "similaridade": 0.858
+          },
+          {
+            "id": "chunk-008",
+            "similaridade": 0.851
+          },
+          {
+            "id": "chunk-035",
+            "similaridade": 0.848
+          },
+          {
+            "id": "chunk-066",
+            "similaridade": 0.847
+          }
+        ],
+        "tokens": {
+          "entrada": 1699,
+          "saida": 667
+        }
+      },
+      {
+        "id": "q08",
+        "pergunta": "Toda empresa precisa ter um encarregado de dados (DPO)? O que ele faz?",
+        "rag": true,
+        "resposta": "**Nem sempre pelos trechos fornecidos, que indicam uma regra geral com possibilidade de exceção.**\n\n**Obrigação de indicar:** o art. 41 estabelece que \"o controlador deverá indicar encarregado pelo tratamento de dados pessoais\" [1]. Pelo §1º, a identidade e os contatos do encarregado devem ser divulgados publicamente, de forma clara e objetiva, preferencialmente no sítio eletrônico do controlador [1].\n\n**Possível dispensa:** o §3º prevê que a autoridade nacional poderá estabelecer normas complementares sobre a definição e as atribuições do encarregado, inclusive hipóteses de dispensa da necessidade de sua indicação, conforme a natureza e o porte da entidade ou o volume de operações de tratamento [2]. Os trechos fornecidos não contêm essas normas, então não é possível dizer se uma empresa específica está dispensada.\n\n**Quem é o encarregado:** é a pessoa indicada pelo controlador e pelo operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a ANPD [4].\n\n**Atividades (art. 41, §2º):**\n- aceitar reclamações e comunicações dos titulares, prestar esclarecimentos e adotar providências [1];\n- receber comunicações da autoridade nacional e adotar providências [2];\n- orientar os funcionários e contratados sobre as práticas de proteção de dados pessoais [2];\n- executar as demais atribuições determinadas pelo controlador ou estabelecidas em normas complementares [2].\n\nPara saber se a sua empresa pode ser dispensada, é preciso consultar as normas complementares da ANPD sobre o tema, que não estão nos trechos fornecidos.",
+        "trechos": [
+          {
+            "id": "chunk-057",
+            "similaridade": 0.864
+          },
+          {
+            "id": "chunk-058",
+            "similaridade": 0.859
+          },
+          {
+            "id": "chunk-007",
+            "similaridade": 0.855
+          },
+          {
+            "id": "chunk-006",
+            "similaridade": 0.853
+          },
+          {
+            "id": "chunk-068",
+            "similaridade": 0.849
+          }
+        ],
+        "tokens": {
+          "entrada": 1811,
+          "saida": 1145
+        }
+      },
+      {
+        "id": "q09",
+        "pergunta": "Qual o prazo para comunicar um vazamento de dados à ANPD?",
+        "rag": true,
+        "resposta": "Não encontrei essa informação nos trechos fornecidos. Eles trazem definições de agentes de tratamento, tratamento, anonimização e consentimento, além de dispositivos sobre a ANPD, o Conselho Nacional de Proteção de Dados Pessoais e da Privacidade e as competências da ANPD, mas não tratam do prazo de comunicação de incidentes de segurança.",
+        "trechos": [
+          {
+            "id": "chunk-007",
+            "similaridade": 0.865
+          },
+          {
+            "id": "chunk-096",
+            "similaridade": 0.86
+          },
+          {
+            "id": "chunk-093",
+            "similaridade": 0.858
+          },
+          {
+            "id": "chunk-083",
+            "similaridade": 0.857
+          },
+          {
+            "id": "chunk-078",
+            "similaridade": 0.856
+          }
+        ],
+        "tokens": {
+          "entrada": 2031,
+          "saida": 209
+        }
+      },
+      {
+        "id": "q10",
+        "pergunta": "Qual o valor máximo da multa por descumprir a LGPD?",
+        "rag": true,
+        "resposta": "O valor máximo da **multa simples** é de **R$ 50.000.000,00 (cinquenta milhões de reais) por infração**. Além desse teto, a multa simples corresponde a até 2% do faturamento da pessoa jurídica de direito privado, grupo ou conglomerado no Brasil no último exercício, excluídos os tributos [1].\n\nA multa diária também está sujeita ao mesmo limite total de R$ 50.000.000,00 [1].\n\nOs trechos fornecidos não mostram o número do artigo a que esses incisos pertencem.",
+        "trechos": [
+          {
+            "id": "chunk-071",
+            "similaridade": 0.858
+          },
+          {
+            "id": "chunk-072",
+            "similaridade": 0.846
+          },
+          {
+            "id": "chunk-033",
+            "similaridade": 0.843
+          },
+          {
+            "id": "chunk-035",
+            "similaridade": 0.841
+          },
+          {
+            "id": "chunk-061",
+            "similaridade": 0.84
+          }
+        ],
+        "tokens": {
+          "entrada": 1804,
+          "saida": 340
+        }
+      },
+      {
+        "id": "q11",
+        "pergunta": "A ANPD é uma Autoridade ou uma Agência? Qual a natureza jurídica dela?",
+        "rag": true,
+        "resposta": "A ANPD é uma **agência**: o Art. 55-A cria a \"Agência Nacional de Proteção de Dados (ANPD)\" [5]. O mesmo dispositivo a define como **autarquia de natureza especial**, vinculada ao Ministério da Justiça e Segurança Pública, com autonomia funcional, técnica, decisória, administrativa e financeira, patrimônio próprio e sede e foro no Distrito Federal, nos termos da Lei nº 13.848, de 2019 [5].\n\nOs trechos fornecidos não usam a palavra \"autoridade\" para se referir à ANPD, por isso não é possível confirmar, a partir deles, se esse termo tem algum significado jurídico específico.",
+        "trechos": [
+          {
+            "id": "chunk-079",
+            "similaridade": 0.875
+          },
+          {
+            "id": "chunk-093",
+            "similaridade": 0.87
+          },
+          {
+            "id": "chunk-089",
+            "similaridade": 0.867
+          },
+          {
+            "id": "chunk-082",
+            "similaridade": 0.866
+          },
+          {
+            "id": "chunk-078",
+            "similaridade": 0.866
+          }
+        ],
+        "tokens": {
+          "entrada": 2146,
+          "saida": 741
+        }
+      },
+      {
+        "id": "q12",
+        "pergunta": "A ANPD pode editar normas e fiscalizar empresas?",
+        "rag": true,
+        "resposta": "Sim, com ressalvas.\n\n**Fiscalização:** o art. 55-J, IV, atribui à ANPD a competência para \"fiscalizar e aplicar sanções em caso de tratamento de dados realizado em descumprimento à legislação\", mediante processo administrativo que assegure o contraditório, a ampla defesa e o direito de recurso [1]. O inciso I acrescenta que cabe à ANPD \"zelar pela proteção dos dados pessoais, nos termos da legislação\" [1].\n\n**Edição de normas:** os trechos não trazem um dispositivo que diga expressamente \"compete à ANPD editar normas\". Porém, o § 2º do art. 55-J pressupõe essa competência ao dispor que \"os regulamentos e as normas editados pela ANPD devem ser precedidos de consulta e audiências públicas, bem como de análises de impacto regulatório\" [2].\n\n**Limites:** ao impor condicionantes administrativas a agentes de tratamento privados (limites, encargos ou sujeições), a ANPD deve observar a exigência de mínima intervenção, assegurados os fundamentos, princípios e direitos dos titulares [2] (§ 1º do art. 55-J).\n\nOs trechos fornecidos estão incompletos, por isso a análise se limita ao que aparece neles.",
+        "trechos": [
+          {
+            "id": "chunk-083",
+            "similaridade": 0.878
+          },
+          {
+            "id": "chunk-089",
+            "similaridade": 0.872
+          },
+          {
+            "id": "chunk-096",
+            "similaridade": 0.872
+          },
+          {
+            "id": "chunk-090",
+            "similaridade": 0.87
+          },
+          {
+            "id": "chunk-082",
+            "similaridade": 0.867
+          }
+        ],
+        "tokens": {
+          "entrada": 1839,
+          "saida": 780
+        }
+      },
+      {
+        "id": "q13",
+        "pergunta": "A LGPD se aplica a dados usados em reportagens jornalísticas? Esse artigo foi alterado por alguma lei?",
+        "rag": true,
+        "resposta": "Não é possível responder com base nos trechos fornecidos.\n\n**Aplicação a reportagens jornalísticas:** os trechos não tratam de jornalismo nem de exceções ao escopo da lei. Eles abordam dados pessoais sensíveis [1], tratamento de dados de crianças [2], atuação da ANPD [3], eliminação de dados após o tratamento (art. 16) [4] e estudos e pesquisas [5].\n\n**Alterações por outra lei:** os trechos não trazem histórico de redação nem menção a qualquer lei que tenha alterado os dispositivos. Por isso, não é possível afirmar se houve alteração.\n\nPara essas duas questões, seria preciso consultar o texto completo da lei, incluindo o artigo que trata das exceções ao escopo, e a versão atualizada do dispositivo, com as notas de alteração.",
+        "trechos": [
+          {
+            "id": "chunk-024",
+            "similaridade": 0.882
+          },
+          {
+            "id": "chunk-030",
+            "similaridade": 0.874
+          },
+          {
+            "id": "chunk-089",
+            "similaridade": 0.874
+          },
+          {
+            "id": "chunk-033",
+            "similaridade": 0.873
+          },
+          {
+            "id": "chunk-028",
+            "similaridade": 0.873
+          }
+        ],
+        "tokens": {
+          "entrada": 1781,
+          "saida": 631
+        }
+      },
+      {
+        "id": "q14",
+        "pergunta": "O que a LGPD mudou no Marco Civil da Internet?",
+        "rag": true,
+        "resposta": "A LGPD alterou o Marco Civil da Internet (Lei nº 12.965/2014) por meio do **art. 60**, que modificou o **art. 7º, inciso X**, para prever a **exclusão definitiva dos dados pessoais** que o usuário tiver fornecido a uma aplicação de internet, a seu requerimento, ao término da relação entre as partes [1].\n\nA exclusão não se aplica às hipóteses de **guarda obrigatória de registros** previstas no próprio Marco Civil e na lei que dispõe sobre proteção de dados pessoais [1].\n\nOs trechos fornecidos não trazem outras alterações feitas pela LGPD ao Marco Civil.",
+        "trechos": [
+          {
+            "id": "chunk-097",
+            "similaridade": 0.86
+          },
+          {
+            "id": "chunk-000",
+            "similaridade": 0.843
+          },
+          {
+            "id": "chunk-095",
+            "similaridade": 0.842
+          },
+          {
+            "id": "chunk-094",
+            "similaridade": 0.841
+          },
+          {
+            "id": "chunk-084",
+            "similaridade": 0.837
+          }
+        ],
+        "tokens": {
+          "entrada": 1840,
+          "saida": 415
+        }
+      },
+      {
+        "id": "q15",
+        "pergunta": "Quando a LGPD entrou em vigor?",
+        "rag": true,
+        "resposta": "A LGPD não entrou em vigor de uma só vez. O art. 65 prevê datas diferentes conforme o dispositivo [4]:\n\n- **Dia 28 de dezembro de 2018**: arts. 55-A a 55-L, 58-A e 58-B.\n- **Dia 1º de agosto de 2021**: arts. 52, 53 e 54 (inciso I-A).\n- **24 meses após a data de sua publicação**: demais artigos (inciso II).\n\nOs trechos fornecidos não informam a data de publicação da lei, então não é possível calcular a data exata de vigência dos demais artigos.",
+        "trechos": [
+          {
+            "id": "chunk-097",
+            "similaridade": 0.846
+          },
+          {
+            "id": "chunk-000",
+            "similaridade": 0.846
+          },
+          {
+            "id": "chunk-084",
+            "similaridade": 0.839
+          },
+          {
+            "id": "chunk-100",
+            "similaridade": 0.837
+          },
+          {
+            "id": "chunk-048",
+            "similaridade": 0.837
+          }
+        ],
+        "tokens": {
+          "entrada": 1771,
+          "saida": 404
+        }
+      },
+      {
+        "id": "q16",
+        "pergunta": "Quem sancionou a LGPD e em que data?",
+        "rag": true,
+        "resposta": "Não é possível responder com base nos trechos fornecidos. Eles tratam de sanções, direitos do titular, eliminação de dados e competências da ANPD, mas não informam quem sancionou a LGPD nem a data da sanção.",
+        "trechos": [
+          {
+            "id": "chunk-072",
+            "similaridade": 0.849
+          },
+          {
+            "id": "chunk-035",
+            "similaridade": 0.846
+          },
+          {
+            "id": "chunk-083",
+            "similaridade": 0.843
+          },
+          {
+            "id": "chunk-033",
+            "similaridade": 0.843
+          },
+          {
+            "id": "chunk-091",
+            "similaridade": 0.841
+          }
+        ],
+        "tokens": {
+          "entrada": 1779,
+          "saida": 128
+        }
+      },
+      {
+        "id": "q17",
+        "pergunta": "Qual a pena de prisão para quem vaza dados pessoais?",
+        "rag": true,
+        "resposta": "Os trechos fornecidos não tratam de pena de prisão nem de sanções penais para vazamento de dados pessoais. Eles abrangem o tratamento de dados em hipóteses de segurança pública e investigação [1], direitos do titular, como petições à autoridade nacional e revogação do consentimento [2], o objetivo e os fundamentos da lei [3], definições como as de agentes de tratamento e anonimização [4] e competências da Agência Nacional de Proteção de Dados [5].\n\nNão tenho base nesses trechos para responder à pergunta. Para essa informação, seria preciso consultar os dispositivos da lei que tratam de sanções, ou a legislação penal aplicável.",
+        "trechos": [
+          {
+            "id": "chunk-003",
+            "similaridade": 0.87
+          },
+          {
+            "id": "chunk-035",
+            "similaridade": 0.861
+          },
+          {
+            "id": "chunk-000",
+            "similaridade": 0.856
+          },
+          {
+            "id": "chunk-007",
+            "similaridade": 0.854
+          },
+          {
+            "id": "chunk-084",
+            "similaridade": 0.853
+          }
+        ],
+        "tokens": {
+          "entrada": 1788,
+          "saida": 427
+        }
+      },
+      {
+        "id": "q18",
+        "pergunta": "Qual o prazo para devolver um produto comprado pela internet?",
+        "rag": true,
+        "resposta": "Não encontrei essa informação nos trechos fornecidos. Os trechos da LGPD tratam de direitos do titular de dados, comunicação de incidentes, término do tratamento, consentimento e legítimo interesse, mas não tratam de prazo para devolução de produtos comprados pela internet. Essa matéria não é regulada pela LGPD, então não é possível responder com base nesses trechos.",
+        "trechos": [
+          {
+            "id": "chunk-038",
+            "similaridade": 0.84
+          },
+          {
+            "id": "chunk-065",
+            "similaridade": 0.839
+          },
+          {
+            "id": "chunk-032",
+            "similaridade": 0.834
+          },
+          {
+            "id": "chunk-095",
+            "similaridade": 0.832
+          },
+          {
+            "id": "chunk-020",
+            "similaridade": 0.831
+          }
+        ],
+        "tokens": {
+          "entrada": 1797,
+          "saida": 137
+        }
+      },
+      {
+        "id": "q19",
+        "pergunta": "O Art. 56 da LGPD está em vigor?",
+        "rag": true,
+        "resposta": "Os trechos fornecidos não trazem o texto do Art. 56 nem informação sobre a situação atual dele, então não é possível confirmar se ele está em vigor.\n\nO que os trechos dizem sobre vigência: o Art. 65 fixa datas para alguns artigos, como os arts. 55-A a 55-L, 58-A e 58-B (28/12/2018), e os arts. 52, 53 e 54 (1º/8/2021). Para os \"demais artigos\", o inciso II estabelece vigência 24 meses após a data de publicação [2]. Como o Art. 56 não aparece nas datas específicas, ele se enquadraria nessa regra residual. Mas os trechos não informam a data de publicação da lei, então não é possível calcular a data exata, nem verificar se houve alteração posterior.\n\nPara confirmar, consulte o texto atualizado da lei no Planalto ou na ANPD.",
+        "trechos": [
+          {
+            "id": "chunk-097",
+            "similaridade": 0.888
+          },
+          {
+            "id": "chunk-100",
+            "similaridade": 0.877
+          },
+          {
+            "id": "chunk-096",
+            "similaridade": 0.868
+          },
+          {
+            "id": "chunk-083",
+            "similaridade": 0.867
+          },
+          {
+            "id": "chunk-000",
+            "similaridade": 0.867
+          }
+        ],
+        "tokens": {
+          "entrada": 1802,
+          "saida": 836
+        }
+      },
+      {
+        "id": "q20",
+        "pergunta": "O que diz o Art. 55-B?",
+        "rag": true,
+        "resposta": "O Art. 55-B está revogado pela Lei nº 14.460, de 2022. Os trechos fornecidos trazem apenas essa indicação [2], não o conteúdo original do artigo.",
+        "trechos": [
+          {
+            "id": "chunk-100",
+            "similaridade": 0.857
+          },
+          {
+            "id": "chunk-079",
+            "similaridade": 0.849
+          },
+          {
+            "id": "chunk-081",
+            "similaridade": 0.848
+          },
+          {
+            "id": "chunk-080",
+            "similaridade": 0.847
+          },
+          {
+            "id": "chunk-083",
+            "similaridade": 0.845
+          }
+        ],
+        "tokens": {
+          "entrada": 1910,
+          "saida": 153
+        }
+      },
+      {
+        "id": "q21",
+        "pergunta": "A LGPD prevê a suspensão do banco de dados como sanção?",
+        "rag": true,
+        "resposta": "Sim. A suspensão aparece como sanção em dois incisos:\n\n- **Inciso X:** suspensão parcial do funcionamento do banco de dados relacionado à infração, pelo período máximo de 6 (seis) meses, prorrogável por igual período, até a regularização pelo controlador [3][1].\n- **Inciso XI:** suspensão do exercício da atividade de tratamento dos dados pessoais relacionados à infração, pelo mesmo prazo máximo de 6 meses, prorrogável por igual período [1].\n\nEssas sanções são aplicadas após procedimento administrativo que garanta ampla defesa, de forma gradativa, isolada ou cumulativa, conforme as peculiaridades do caso e critérios como a gravidade da infração, a boa-fé do infrator e a vantagem auferida ou pretendida [1]. A aplicação das sanções compete exclusivamente à ANPD [2].\n\nOs trechos fornecidos não informam o número do artigo que contém esses incisos.",
+        "trechos": [
+          {
+            "id": "chunk-072",
+            "similaridade": 0.882
+          },
+          {
+            "id": "chunk-091",
+            "similaridade": 0.865
+          },
+          {
+            "id": "chunk-071",
+            "similaridade": 0.864
+          },
+          {
+            "id": "chunk-004",
+            "similaridade": 0.861
+          },
+          {
+            "id": "chunk-008",
+            "similaridade": 0.859
+          }
+        ],
+        "tokens": {
+          "entrada": 1780,
+          "saida": 830
+        }
+      }
+    ]
+  },
+  {
+    "data": "2026-12-13T09:52:58",
+    "colecao": "lgpd_chunks",
+    "top_k": 5,
+    "modelo_embedding": "intfloat/multilingual-e5-small",
+    "modelo_claude": "claude-haiku-5-5",
+    "prompt_sistema": "Você responde perguntas sobre a Lei Geral de Proteção de Dados Pessoais (LGPD, Lei nº 13.709/2018).\n\nRegras:\n- Responda usando somente os trechos da lei fornecidos em <trechos>. Não use conhecimento próprio sobre a LGPD ou sobre outras leis.\n- Cite os trechos que usou pelo número entre colchetes, por exemplo [2], e o artigo quando ele aparecer no trecho.\n- Se os trechos não contêm a informação pedida, diga claramente que ela não está nos trechos fornecidos e não tente responder.\n- Responda em português, de forma direta.",
+    "respostas": [
+      {
+        "id": "q01",
+        "pergunta": "Em quais situações uma empresa pode usar meus dados pessoais?",
+        "rag": true,
+        "resposta": "Com base nos trechos fornecidos, o tratamento de dados pessoais só pode ocorrer nas seguintes hipóteses do **art. 7º**:\n\n- **I** – com o **consentimento** do titular [5];\n- **II** – para o **cumprimento de obrigação legal ou regulatória** pelo controlador [5];\n- **III** – pela **administração pública**, para a execução de políticas públicas previstas em leis e regulamentos ou respaldadas em contratos, convênios ou instrumentos congêneres [5];\n- **IV** – para a **realização de estudos por órgão de pesquisa**, garantida, sempre que possível, a anonimização dos dados [5].\n\nOs trechos não trazem os incisos seguintes do art. 7º, então a lista pode estar incompleta. Há ainda uma menção ao tratamento fundado em \"interesse legítimo\" [3], mas o trecho não mostra o artigo a que pertence, por isso não é possível afirmar com segurança que ela faz parte do art. 7º.\n\nSe os dados forem **sensíveis**, aplica-se uma regra mais restrita. Segundo o **art. 11**, o tratamento só pode ocorrer com consentimento **específico e destacado** do titular para finalidades específicas, ou, sem consentimento, quando for indispensável para cumprir obrigação legal ou regulatória, executar políticas públicas pela administração pública ou realizar estudos por órgão de pesquisa [3].\n\nOs trechos também indicam que o titular pode pedir a eliminação dos dados tratados com seu consentimento e revogar esse consentimento [1]. Além disso, dados usados no exercício regular de direitos do titular não podem ser utilizados em seu prejuízo [2].",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-035",
+            "similaridade": 0.866
+          },
+          {
+            "id": "chunk-040",
+            "similaridade": 0.865
+          },
+          {
+            "id": "chunk-022",
+            "similaridade": 0.865
+          },
+          {
+            "id": "chunk-034",
+            "similaridade": 0.863
+          },
+          {
+            "id": "chunk-013",
+            "similaridade": 0.863
+          }
+        ],
+        "tokens": {
+          "entrada": 1828,
+          "saida": 932
+        }
+      },
+      {
+        "id": "q02",
+        "pergunta": "O que a lei considera dado pessoal sensível?",
+        "rag": true,
+        "resposta": "Segundo o art. 5º, inciso II, a lei considera dado pessoal sensível o \"dado pessoal sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural\" [1].",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-005",
+            "similaridade": 0.881
+          },
+          {
+            "id": "chunk-022",
+            "similaridade": 0.867
+          },
+          {
+            "id": "chunk-024",
+            "similaridade": 0.864
+          },
+          {
+            "id": "chunk-000",
+            "similaridade": 0.86
+          },
+          {
+            "id": "chunk-023",
+            "similaridade": 0.858
+          }
+        ],
+        "tokens": {
+          "entrada": 1838,
+          "saida": 142
+        }
+      },
+      {
+        "id": "q03",
+        "pergunta": "Quando é permitido tratar dados de saúde sem o consentimento do titular?",
+        "rag": true,
+        "resposta": "Com base nos trechos fornecidos, o tratamento de dados pessoais sensíveis, categoria em que se enquadram os dados de saúde, pode ocorrer sem consentimento do titular quando for indispensável para:\n\n- **a)** cumprimento de obrigação legal ou regulatória pelo controlador;\n- **b)** tratamento compartilhado de dados necessários à execução, pela administração pública, de políticas públicas previstas em leis ou regulamentos;\n- **c)** realização de estudos por órgão de pesquisa, garantida, sempre que possível, a anonimização dos dados [4].\n\nOs trechos terminam na alínea \"c\", e a lista do inciso II do art. 11 pode continuar em parte não fornecida. Assim, outras hipóteses que possam existir não aparecem aqui. Os trechos também não definem \"dados de saúde\" nem trazem a classificação expressa desses dados como sensíveis, então essa premissa não está confirmada pelo texto fornecido.",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-035",
+            "similaridade": 0.877
+          },
+          {
+            "id": "chunk-038",
+            "similaridade": 0.876
+          },
+          {
+            "id": "chunk-018",
+            "similaridade": 0.875
+          },
+          {
+            "id": "chunk-022",
+            "similaridade": 0.875
+          },
+          {
+            "id": "chunk-020",
+            "similaridade": 0.873
+          }
+        ],
+        "tokens": {
+          "entrada": 1754,
+          "saida": 937
+        }
+      },
+      {
+        "id": "q04",
+        "pergunta": "Dados anonimizados continuam protegidos pela LGPD?",
+        "rag": true,
+        "resposta": "Em regra, não. Os dados anonimizados não são considerados dados pessoais para os fins da LGPD, mas essa proteção afastada tem exceções.\n\n- **Regra geral:** \"Os dados anonimizados não serão considerados dados pessoais para os fins desta Lei\" [2, Art. 12].\n- **Exceção:** a regra não vale quando o processo de anonimização \"for revertido, utilizando exclusivamente meios próprios, ou quando, com esforços razoáveis, puder ser revertido\" [2, Art. 12].\n- **O que é \"razoável\":** deve-se considerar fatores objetivos, como o custo e o tempo necessários para reverter o processo, de acordo com as tecnologias disponíveis, e a utilização exclusiva de meios próprios [2, Art. 12, §1º].\n- **Perfil comportamental:** dados usados para formar o perfil comportamental de uma pessoa natural, se ela for identificada, também podem ser considerados dados pessoais [4, Art. 12, §2º].\n- **Padrões de anonimização:** a autoridade nacional pode dispor sobre padrões e técnicas de anonimização e verificar sua segurança, ouvido o Conselho Nacional de Proteção de Dados Pessoais [4, Art. 12, §3º].\n\nPortanto, dados anonimizados saem do alcance da LGPD só enquanto a reversão não for possível por meios próprios nem com esforços razoáveis. Os trechos fornecidos não definem em detalhe o que constitui um esforço razoável além dos fatores do §1º.",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-007",
+            "similaridade": 0.858
+          },
+          {
+            "id": "chunk-026",
+            "similaridade": 0.857
+          },
+          {
+            "id": "chunk-033",
+            "similaridade": 0.854
+          },
+          {
+            "id": "chunk-027",
+            "similaridade": 0.853
+          },
+          {
+            "id": "chunk-083",
+            "similaridade": 0.852
+          }
+        ],
+        "tokens": {
+          "entrada": 1779,
+          "saida": 861
+        }
+      },
+      {
+        "id": "q05",
+        "pergunta": "Quais cuidados são exigidos ao tratar dados de crianças?",
+        "rag": true,
+        "resposta": "Ao tratar dados de crianças, a LGPD exige os seguintes cuidados (Art. 14 e parágrafos):\n\n1. **Melhor interesse:** o tratamento deve ser feito em seu melhor interesse, nos termos do Art. 14 e da legislação pertinente [1].\n2. **Consentimento específico e em destaque:** o tratamento de dados de crianças deve ter consentimento específico e em destaque, dado por pelo menos um dos pais ou pelo responsável legal (Art. 14, §1º) [1][4].\n3. **Verificação do consentimento:** o controlador deve realizar todos os esforços razoáveis para verificar que o consentimento foi dado pelo responsável, considerando as tecnologias disponíveis (§5º) [2].\n4. **Transparência pública:** o controlador deve manter pública a informação sobre os tipos de dados coletados, a forma de sua utilização e os procedimentos para o exercício dos direitos do Art. 18 (§2º) [4].\n5. **Não condicionar a participação:** os controladores não podem condicionar a participação da criança em jogos, aplicações de internet ou outras atividades ao fornecimento de informações pessoais além das estritamente necessárias à atividade (§4º) [2].\n6. **Linguagem acessível:** as informações sobre o tratamento devem ser fornecidas de maneira simples, clara e acessível, considerando as características físico-motoras, perceptivas, sensoriais, intelectuais e mentais, e usando recursos audiovisuais quando adequado, de forma a serem compreensíveis para a criança e para os pais ou responsável (§6º) [2][5].\n\n**Exceções ao consentimento (§3º):** podem ser coletados dados de crianças sem o consentimento exigido no §1º apenas quando a coleta for necessária para contatar os pais ou o responsável legal (usados uma única vez e sem armazenamento) ou para a proteção da criança. Em nenhum caso esses dados podem ser repassados a terceiros sem o consentimento [4].\n\nObservação: os trechos fornecidos são fragmentos e não incluem o texto completo do Art. 14, por isso algumas disposições podem não estar detalhadas aqui.",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-029",
+            "similaridade": 0.885
+          },
+          {
+            "id": "chunk-031",
+            "similaridade": 0.876
+          },
+          {
+            "id": "chunk-011",
+            "similaridade": 0.875
+          },
+          {
+            "id": "chunk-030",
+            "similaridade": 0.875
+          },
+          {
+            "id": "chunk-032",
+            "similaridade": 0.865
+          }
+        ],
+        "tokens": {
+          "entrada": 1731,
+          "saida": 1612
+        }
+      },
+      {
+        "id": "q06",
+        "pergunta": "Que direitos eu tenho sobre os meus dados que uma empresa guarda?",
+        "rag": true,
+        "resposta": "Com base nos trechos fornecidos, o titular tem os seguintes direitos sobre dados pessoais tratados por uma empresa (controlador):\n\n**Direitos previstos no art. 18 [1]**, exercíveis \"a qualquer momento e mediante requisição\":\n- **I – Confirmação** de que existe tratamento dos seus dados.\n- **II – Acesso** aos dados.\n- **III – Correção** de dados incompletos, inexatos ou desatualizados.\n- **IV – Anonimização, bloqueio ou eliminação** de dados desnecessários, excessivos ou tratados em desacordo com a Lei.\n- **V – Portabilidade** dos dados a outro fornecedor de serviço ou produto, mediante requisição expressa. O trecho está cortado, então não consta a parte final desse inciso.\n\n**Prazo e forma de acesso [4]:** o acesso pode ser dado em formato simplificado, imediatamente, ou por declaração completa, com origem dos dados, critérios e finalidade do tratamento, no prazo de até 15 dias do requerimento. Os dados devem ser armazenados de forma que favoreça esse acesso, e a informação pode ser entregue por meio eletrônico seguro ou impressa, a critério do titular. Quando o tratamento se baseia em consentimento ou contrato, o titular pode pedir cópia, mas o trecho está cortado e o restante do dispositivo não aparece.\n\n**Decisões automatizadas [2]:** o trecho começa no meio de um artigo (que aparenta tratar de decisões tomadas com base em perfil pessoal, de consumo ou de crédito). Nele, o controlador deve fornecer, quando solicitado, informações claras sobre os critérios e procedimentos usados, observados os segredos comercial e industrial.\n\n**Proteção contra prejuízo [2]:** o art. 21 determina que dados referentes ao exercício regular de direitos pelo titular não podem ser usados em seu prejuízo.\n\n**Fundamento [1]:** o art. 17 garante a titularidade dos dados pessoais e os direitos de liberdade, intimidade e privacidade.\n\nOs trechos fornecidos são parciais. Para o texto completo dos artigos e eventuais exceções, consulte a lei integral.",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-034",
+            "similaridade": 0.873
+          },
+          {
+            "id": "chunk-040",
+            "similaridade": 0.863
+          },
+          {
+            "id": "chunk-023",
+            "similaridade": 0.863
+          },
+          {
+            "id": "chunk-038",
+            "similaridade": 0.863
+          },
+          {
+            "id": "chunk-083",
+            "similaridade": 0.863
+          }
+        ],
+        "tokens": {
+          "entrada": 1793,
+          "saida": 1377
+        }
+      },
+      {
+        "id": "q07",
+        "pergunta": "Posso enviar dados pessoais de clientes para um servidor em outro país?",
+        "rag": true,
+        "resposta": "Não é possível afirmar que sim sem atender às condições do art. 33. Pelos trechos fornecidos, a transferência internacional de dados pessoais só é permitida nos casos previstos nesse artigo [1].\n\nOs trechos disponíveis mostram duas dessas hipóteses:\n\n- **I:** para países ou organismos internacionais que proporcionem grau de proteção de dados pessoais adequado ao previsto na Lei [1].\n- **II:** quando o controlador oferecer e comprovar garantias de cumprimento dos princípios, dos direitos do titular e do regime de proteção previsto na Lei. O texto está cortado nesse ponto, então não consigo confirmar a redação completa [1].\n\nO art. 33 continua além do que foi fornecido, portanto há outras hipóteses que não aparecem nos trechos e que não posso descrever.\n\nSobre a definição, o inciso XV do art. 5º diz que transferência internacional de dados é a \"transferência de dados pessoais para país estrangeiro ou organismo internacional do qual o país seja membro\" [3]. Pela letra da definição, enviar dados para um servidor localizado em outro país parece se enquadrar nela, mas os trechos não esclarecem se a simples hospedagem em servidor estrangeiro é tratada da mesma forma. Isso deve ser verificado no texto completo da lei ou com um especialista.\n\nPara responder com segurança, é preciso verificar o art. 33 completo e identificar em qual hipótese seu caso se encaixa, por exemplo, se o país de destino tem grau de proteção adequado ou se há garantias comprovadas pelo controlador.",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-049",
+            "similaridade": 0.861
+          },
+          {
+            "id": "chunk-098",
+            "similaridade": 0.858
+          },
+          {
+            "id": "chunk-008",
+            "similaridade": 0.851
+          },
+          {
+            "id": "chunk-035",
+            "similaridade": 0.848
+          },
+          {
+            "id": "chunk-066",
+            "similaridade": 0.847
+          }
+        ],
+        "tokens": {
+          "entrada": 1699,
+          "saida": 955
+        }
+      },
+      {
+        "id": "q08",
+        "pergunta": "Toda empresa precisa ter um encarregado de dados (DPO)? O que ele faz?",
+        "rag": true,
+        "resposta": "**Nem toda empresa é obrigada a ter encarregado, segundo os trechos fornecidos.** O Art. 41 diz que o controlador deverá indicar um encarregado pelo tratamento de dados pessoais [1]. Porém, o § 3º permite que a Autoridade Nacional estabeleça normas complementares, inclusive hipóteses de dispensa dessa indicação, conforme a natureza e o porte da entidade ou o volume de operações de tratamento [2]. Os trechos não dizem quais empresas se enquadram nessa dispensa, então não é possível afirmar com base neles se a sua empresa está isenta.\n\n**O que o encarregado faz**, conforme o § 2º do Art. 41 [1][2]:\n- aceita reclamações e comunicações dos titulares, presta esclarecimentos e adota providências;\n- recebe comunicações da autoridade nacional e adota providências;\n- orienta os funcionários e contratados sobre as práticas de proteção de dados pessoais;\n- executa as demais atribuições determinadas pelo controlador ou previstas em normas complementares.\n\n**Outros pontos dos trechos:**\n- A identidade e as informações de contato do encarregado devem ser divulgadas publicamente, de forma clara e objetiva, preferencialmente no site do controlador (Art. 41, § 1º) [1].\n- O Art. 5º, VIII, define o encarregado como a pessoa indicada pelo controlador e pelo operador para atuar como canal de comunicação entre o controlador, os titulares e a ANPD [4].",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-057",
+            "similaridade": 0.864
+          },
+          {
+            "id": "chunk-058",
+            "similaridade": 0.859
+          },
+          {
+            "id": "chunk-007",
+            "similaridade": 0.855
+          },
+          {
+            "id": "chunk-006",
+            "similaridade": 0.853
+          },
+          {
+            "id": "chunk-068",
+            "similaridade": 0.849
+          }
+        ],
+        "tokens": {
+          "entrada": 1811,
+          "saida": 1069
+        }
+      },
+      {
+        "id": "q09",
+        "pergunta": "Qual o prazo para comunicar um vazamento de dados à ANPD?",
+        "rag": true,
+        "resposta": "Os trechos fornecidos não contêm a informação sobre o prazo para comunicar um vazamento de dados à ANPD. Eles tratam de definições (como tratamento, anonimização e consentimento), da composição e das competências da ANPD e do Conselho Nacional de Proteção de Dados Pessoais e da Privacidade [1][2][4]. Não é possível responder a essa pergunta com base apenas neles.",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-007",
+            "similaridade": 0.865
+          },
+          {
+            "id": "chunk-096",
+            "similaridade": 0.86
+          },
+          {
+            "id": "chunk-093",
+            "similaridade": 0.858
+          },
+          {
+            "id": "chunk-083",
+            "similaridade": 0.857
+          },
+          {
+            "id": "chunk-078",
+            "similaridade": 0.856
+          }
+        ],
+        "tokens": {
+          "entrada": 2031,
+          "saida": 144
+        }
+      },
+      {
+        "id": "q10",
+        "pergunta": "Qual o valor máximo da multa por descumprir a LGPD?",
+        "rag": true,
+        "resposta": "O valor máximo da multa simples é de **R$ 50.000.000,00 (cinquenta milhões de reais) por infração**. Ela corresponde a até 2% do faturamento da pessoa jurídica de direito privado, grupo ou conglomerado no Brasil no último exercício, excluídos os tributos [1].\n\nA multa diária também está sujeita ao mesmo limite total [1]. Os trechos fornecidos não mostram o número do artigo que contém essas sanções.",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-071",
+            "similaridade": 0.858
+          },
+          {
+            "id": "chunk-072",
+            "similaridade": 0.846
+          },
+          {
+            "id": "chunk-033",
+            "similaridade": 0.843
+          },
+          {
+            "id": "chunk-035",
+            "similaridade": 0.841
+          },
+          {
+            "id": "chunk-061",
+            "similaridade": 0.84
+          }
+        ],
+        "tokens": {
+          "entrada": 1804,
+          "saida": 301
+        }
+      },
+      {
+        "id": "q11",
+        "pergunta": "A ANPD é uma Autoridade ou uma Agência? Qual a natureza jurídica dela?",
+        "rag": true,
+        "resposta": "Pelos trechos fornecidos, a ANPD é uma **agência**, não uma \"autoridade\". O art. 55-A diz: \"Fica criada a Agência Nacional de Proteção de Dados (ANPD), autarquia de natureza especial vinculada ao Ministério da Justiça e Segurança Pública, dotada de autonomia funcional, técnica, decisória, administrativa e financeira, com patrimônio próprio e com sede e foro no Distrito Federal, nos termos da Lei nº 13.848, de 25 de junho de 2019\" [5].\n\nAssim, sua natureza jurídica, segundo esse dispositivo, é de **autarquia de natureza especial**, vinculada ao Ministério da Justiça e Segurança Pública, com autonomia funcional, técnica, decisória, administrativa e financeira, patrimônio próprio e sede no Distrito Federal [5].\n\nOs trechos não trazem a expressão \"autoridade\" como nome ou qualificação da ANPD. Também não informam se houve alterações posteriores à vinculação ministerial, pois os §§ 1º a 3º do art. 55-A e o art. 55-B aparecem como revogados pela Lei nº 14.460/2022 [5][1].",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-079",
+            "similaridade": 0.875
+          },
+          {
+            "id": "chunk-093",
+            "similaridade": 0.87
+          },
+          {
+            "id": "chunk-089",
+            "similaridade": 0.867
+          },
+          {
+            "id": "chunk-082",
+            "similaridade": 0.866
+          },
+          {
+            "id": "chunk-078",
+            "similaridade": 0.866
+          }
+        ],
+        "tokens": {
+          "entrada": 2146,
+          "saida": 903
+        }
+      },
+      {
+        "id": "q12",
+        "pergunta": "A ANPD pode editar normas e fiscalizar empresas?",
+        "rag": true,
+        "resposta": "**Sim, com base nos trechos fornecidos.**\n\n- **Fiscalização e sanções:** o art. 55-J, incisos I e IV, atribui à ANPD o dever de zelar pela proteção de dados pessoais e de \"fiscalizar e aplicar sanções em caso de tratamento de dados realizado em descumprimento à legislação, mediante processo administrativo que assegure o contraditório, a ampla defesa e o direito de recurso\" [1].\n\n- **Edição de normas:** o § 2º prevê que \"os regulamentos e as normas editados pela ANPD devem ser precedidos de consulta e audiências públicas, bem como de análises de impacto regulatório\" [2]. Esse dispositivo pressupõe a edição de normas, mas os trechos não trazem um inciso expresso dizendo que a ANPD \"compete editar normas\".\n\n- **Limites à atuação:** ao impor condicionantes administrativas a agentes de tratamento privados, a ANPD deve observar a \"exigência de mínima intervenção\" e os fundamentos, princípios e direitos dos titulares [2, § 1º].\n\nOs trechos não indicam o número do artigo a que pertencem os §§ 1º e 2º citados, e a parte inicial do trecho [2] está cortada.",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-083",
+            "similaridade": 0.878
+          },
+          {
+            "id": "chunk-089",
+            "similaridade": 0.872
+          },
+          {
+            "id": "chunk-096",
+            "similaridade": 0.872
+          },
+          {
+            "id": "chunk-090",
+            "similaridade": 0.87
+          },
+          {
+            "id": "chunk-082",
+            "similaridade": 0.867
+          }
+        ],
+        "tokens": {
+          "entrada": 1839,
+          "saida": 873
+        }
+      },
+      {
+        "id": "q13",
+        "pergunta": "A LGPD se aplica a dados usados em reportagens jornalísticas? Esse artigo foi alterado por alguma lei?",
+        "rag": true,
+        "resposta": "Os trechos fornecidos não respondem a nenhuma das duas perguntas.\n\n1. **Aplicação a reportagens jornalísticas:** Os trechos não tratam de jornalismo nem de exceções para atividades de imprensa. Não é possível afirmar, com base neles, se a LGPD se aplica ou não a esse caso.\n\n2. **Alterações legislativas:** Os trechos não trazem notas sobre redação dada por outra lei nem mencionam alterações. Assim, não é possível dizer se o dispositivo foi modificado.\n\nOs trechos tratam de temas como dados sensíveis [1], dados de crianças [2], atuação da ANPD [3], eliminação de dados após o término do tratamento (art. 16) [4] e estudos e pesquisas [5]. Nenhum deles é sobre atividade jornalística.\n\nPara responder, seria preciso consultar o texto completo da lei, que contém o dispositivo sobre tratamento de dados para fins jornalísticos, e a versão atualizada da lei, com as notas de alteração. Se você puder me enviar esses trechos, posso analisá-los.",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-024",
+            "similaridade": 0.882
+          },
+          {
+            "id": "chunk-030",
+            "similaridade": 0.874
+          },
+          {
+            "id": "chunk-089",
+            "similaridade": 0.874
+          },
+          {
+            "id": "chunk-033",
+            "similaridade": 0.873
+          },
+          {
+            "id": "chunk-028",
+            "similaridade": 0.873
+          }
+        ],
+        "tokens": {
+          "entrada": 1781,
+          "saida": 813
+        }
+      },
+      {
+        "id": "q14",
+        "pergunta": "O que a LGPD mudou no Marco Civil da Internet?",
+        "rag": true,
+        "resposta": "O art. 60 da LGPD altera o Marco Civil da Internet (Lei nº 12.965/2014) e acrescenta ao seu art. 7º o inciso X, que garante a **exclusão definitiva dos dados pessoais** fornecidos a uma aplicação de internet, a pedido do titular, ao término da relação entre as partes [1].\n\nEssa exclusão não se aplica às hipóteses de **guarda obrigatória de registros** previstas no próprio Marco Civil e na lei que trata da proteção de dados pessoais [1].\n\nOs trechos fornecidos não trazem outras alterações do Marco Civil além dessa.",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-097",
+            "similaridade": 0.86
+          },
+          {
+            "id": "chunk-000",
+            "similaridade": 0.843
+          },
+          {
+            "id": "chunk-095",
+            "similaridade": 0.842
+          },
+          {
+            "id": "chunk-094",
+            "similaridade": 0.841
+          },
+          {
+            "id": "chunk-084",
+            "similaridade": 0.837
+          }
+        ],
+        "tokens": {
+          "entrada": 1840,
+          "saida": 376
+        }
+      },
+      {
+        "id": "q15",
+        "pergunta": "Quando a LGPD entrou em vigor?",
+        "rag": true,
+        "resposta": "A LGPD não entrou em vigor em uma única data. O art. 65 fixa datas diferentes para cada grupo de artigos [4]:\n\n- **28 de dezembro de 2018**: arts. 55-A a 55-L, 58-A e 58-B [4].\n- **1º de agosto de 2021**: arts. 52, 53 e 54 [4].\n- **24 meses após a data de sua publicação**: demais artigos [4].\n\nOs trechos fornecidos não informam a data de publicação da lei, então não é possível calcular a data exata de entrada em vigor dos demais artigos.",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-097",
+            "similaridade": 0.846
+          },
+          {
+            "id": "chunk-000",
+            "similaridade": 0.846
+          },
+          {
+            "id": "chunk-084",
+            "similaridade": 0.839
+          },
+          {
+            "id": "chunk-100",
+            "similaridade": 0.837
+          },
+          {
+            "id": "chunk-048",
+            "similaridade": 0.837
+          }
+        ],
+        "tokens": {
+          "entrada": 1771,
+          "saida": 418
+        }
+      },
+      {
+        "id": "q16",
+        "pergunta": "Quem sancionou a LGPD e em que data?",
+        "rag": true,
+        "resposta": "Não encontrei essa informação nos trechos fornecidos. Os trechos tratam de sanções aplicáveis pela ANPD [1], direitos do titular [2], competências da ANPD [3], [5] e eliminação de dados [4], mas não mencionam quem sancionou a LGPD nem a data da sanção.",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-072",
+            "similaridade": 0.849
+          },
+          {
+            "id": "chunk-035",
+            "similaridade": 0.846
+          },
+          {
+            "id": "chunk-083",
+            "similaridade": 0.843
+          },
+          {
+            "id": "chunk-033",
+            "similaridade": 0.843
+          },
+          {
+            "id": "chunk-091",
+            "similaridade": 0.841
+          }
+        ],
+        "tokens": {
+          "entrada": 1779,
+          "saida": 160
+        }
+      },
+      {
+        "id": "q17",
+        "pergunta": "Qual a pena de prisão para quem vaza dados pessoais?",
+        "rag": true,
+        "resposta": "Os trechos fornecidos não tratam de pena de prisão nem de sanções penais para quem vaza dados pessoais, por isso não é possível responder a essa pergunta com base neles.\n\nOs trechos apresentados falam sobre o objeto da lei [3], os direitos do titular [2], as definições de tratamento e anonimização [4] e as competências da Autoridade Nacional de Proteção de Dados (ANPD) [5], mas nenhum deles menciona penalidades.",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-003",
+            "similaridade": 0.87
+          },
+          {
+            "id": "chunk-035",
+            "similaridade": 0.861
+          },
+          {
+            "id": "chunk-000",
+            "similaridade": 0.856
+          },
+          {
+            "id": "chunk-007",
+            "similaridade": 0.854
+          },
+          {
+            "id": "chunk-084",
+            "similaridade": 0.853
+          }
+        ],
+        "tokens": {
+          "entrada": 1788,
+          "saida": 293
+        }
+      },
+      {
+        "id": "q18",
+        "pergunta": "Qual o prazo para devolver um produto comprado pela internet?",
+        "rag": true,
+        "resposta": "Os trechos fornecidos não contêm informação sobre prazo para devolução de produtos comprados pela internet. Trata-se de tema do direito do consumidor, que não é tratado nesses trechos da LGPD.\n\nO único prazo de 15 (quinze) dias que aparece nos trechos é o da declaração clara e completa que o controlador deve fornecer ao titular em resposta a requerimento de acesso a dados pessoais [1]. Esse prazo não se aplica à devolução de produtos.",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-038",
+            "similaridade": 0.84
+          },
+          {
+            "id": "chunk-065",
+            "similaridade": 0.839
+          },
+          {
+            "id": "chunk-032",
+            "similaridade": 0.834
+          },
+          {
+            "id": "chunk-095",
+            "similaridade": 0.832
+          },
+          {
+            "id": "chunk-020",
+            "similaridade": 0.831
+          }
+        ],
+        "tokens": {
+          "entrada": 1797,
+          "saida": 301
+        }
+      },
+      {
+        "id": "q19",
+        "pergunta": "O Art. 56 da LGPD está em vigor?",
+        "rag": true,
+        "resposta": "Não é possível responder com base nos trechos fornecidos. O Art. 56 não aparece neles.\n\nO que os trechos trazem sobre vigência está no Art. 65, que lista datas para os arts. 55-A a 55-L, 58-A, 58-B, 52, 53 e 54, e fixa 24 meses após a publicação para os \"demais artigos\" [2]. O Art. 56 não está entre os citados, mas os trechos não trazem seu texto nem confirmam sua situação específica. Para saber se ele está em vigor, é preciso consultar o texto integral da lei.",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-097",
+            "similaridade": 0.888
+          },
+          {
+            "id": "chunk-100",
+            "similaridade": 0.877
+          },
+          {
+            "id": "chunk-096",
+            "similaridade": 0.868
+          },
+          {
+            "id": "chunk-083",
+            "similaridade": 0.867
+          },
+          {
+            "id": "chunk-000",
+            "similaridade": 0.867
+          }
+        ],
+        "tokens": {
+          "entrada": 1802,
+          "saida": 617
+        }
+      },
+      {
+        "id": "q20",
+        "pergunta": "O que diz o Art. 55-B?",
+        "rag": true,
+        "resposta": "O Art. 55-B está revogado. O trecho fornecido diz apenas: \"Art. 55-B. (Revogado pela Lei nº 14.460, de 2022)\" [2]. Os trechos não trazem o texto original do artigo, então não é possível dizer o que ele estabelecia.",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-100",
+            "similaridade": 0.857
+          },
+          {
+            "id": "chunk-079",
+            "similaridade": 0.849
+          },
+          {
+            "id": "chunk-081",
+            "similaridade": 0.848
+          },
+          {
+            "id": "chunk-080",
+            "similaridade": 0.847
+          },
+          {
+            "id": "chunk-083",
+            "similaridade": 0.845
+          }
+        ],
+        "tokens": {
+          "entrada": 1910,
+          "saida": 193
+        }
+      },
+      {
+        "id": "q21",
+        "pergunta": "A LGPD prevê a suspensão do banco de dados como sanção?",
+        "rag": true,
+        "resposta": "Sim. Entre as sanções listadas, o inciso X prevê a **\"suspensão parcial do funcionamento do banco de dados a que se refere a infração\"** [3]. O trecho é cortado logo depois de \"pelo período máximo de\", então o prazo máximo não aparece nos trechos fornecidos.\n\nOs trechos também mostram que essas sanções são aplicadas após procedimento administrativo que assegure a ampla defesa, de forma gradativa, isolada ou cumulativa, conforme as circunstâncias do caso [1]. Não consta nos trechos o número do artigo em que essas sanções estão previstas.",
+        "stop_reason": "end_turn",
+        "trechos": [
+          {
+            "id": "chunk-072",
+            "similaridade": 0.882
+          },
+          {
+            "id": "chunk-091",
+            "similaridade": 0.865
+          },
+          {
+            "id": "chunk-071",
+            "similaridade": 0.864
+          },
+          {
+            "id": "chunk-004",
+            "similaridade": 0.861
+          },
+          {
+            "id": "chunk-008",
+            "similaridade": 0.859
+          }
+        ],
+        "tokens": {
+          "entrada": 1780,
+          "saida": 686
+        }
+      }
+    ]
+  }
+]
